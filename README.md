@@ -1,4 +1,4 @@
-[計算神経科学の研究](https://github.com/MunechikaHaruki/SINDyNeuroSurrogate)をしています。
+[計算神経科学の研究](https://github.com/MunechikaHaruki/NeuroSurrogate)をしています。
 
 ## 🛠 My Tech Stack
 
